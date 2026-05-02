@@ -1,0 +1,10 @@
+1,Bishal,5,Active,Warrior
+2,Shrijana,3,Active,Mage
+3,Bibek,4,Active,Warrior
+4,Arun,2,Injured,Mage
+5,Laxman,6,Active,Warrior
+6,Shally,3,Retired,Mage
+7,Anita,5,Active,Warrior
+8,Sandy,2,Active,Mage
+9,Peter,4,Active,Warrior
+10,Manoj,3,Active,Mage
